@@ -1,5 +1,5 @@
 {
-  "savedBy": "0.25.1",
+  "savedBy": "0.26.0",
   "activeComp": 1,
   "openComps": [
     1
@@ -47,12 +47,12 @@
         ],
         "work_area": [
           0,
-          4233600000
+          8128512000000
         ],
         "layers": [
           {
             "id": 3,
-            "name": "01_chaos_hook.jpg",
+            "name": " ",
             "source": {
               "type": "Footage",
               "item": 2
@@ -580,7 +580,7 @@
         ],
         "loop_count": 1,
         "codec": "JPG",
-        "missing": false
+        "missing": true
       }
     }
   },
@@ -617,7 +617,7 @@
         "format": "H264",
         "channels": "Rgb",
         "alpha_mode": "Straight",
-        "output": "[compName].[fileExtension]",
+        "output": "/Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/GasFlow_SaaS_Ad_Final.mp4",
         "quality": 90,
         "bitrate_kbps": 15000,
         "webm_bitrate": false,
@@ -658,82 +658,7 @@
         "include_project_link": true
       },
       "started": null,
-      "render_time": null,
-      "last_output": null
-    },
-    {
-      "id": 2,
-      "comp": 1,
-      "render": true,
-      "status": "Queued",
-      "settings": {
-        "name": "Best Settings",
-        "quality": "Best",
-        "resolution": 1.0,
-        "time_span": {
-          "kind": "WorkArea"
-        },
-        "frame_rate": null,
-        "motion_blur": true,
-        "motion_blur_mode": "OnForChecked",
-        "frame_blending": "OnForChecked",
-        "field_render": "Off",
-        "pulldown": "Off",
-        "effects": "Current",
-        "solo": "Current",
-        "guide_layers": "AllOff",
-        "color_depth": "Current",
-        "skip_existing": false,
-        "proxy_use": "UseNone",
-        "storage_overflow": true
-      },
-      "output": {
-        "name": "H.264 - Match Render Settings - 15 Mbps",
-        "format": "H264",
-        "channels": "Rgb",
-        "alpha_mode": "Straight",
-        "output": "[compName]_1.[fileExtension]",
-        "quality": 90,
-        "bitrate_kbps": 15000,
-        "webm_bitrate": false,
-        "keyframe_interval": 0,
-        "prores_profile": "Hq",
-        "exr_compression": "Zip",
-        "exr_bit_depth": "Float",
-        "crop": {
-          "enabled": false,
-          "use_roi": false,
-          "roi": null,
-          "top": 0,
-          "left": 0,
-          "bottom": 0,
-          "right": 0
-        },
-        "resize": {
-          "enabled": false,
-          "width": 1920,
-          "height": 1080,
-          "lock_aspect": true,
-          "quality": "High"
-        },
-        "audio": "Auto",
-        "audio_sample_rate": 48000,
-        "audio_channels": 2,
-        "audio_format": "S16",
-        "gif_loop": true,
-        "codec": {
-          "profile": "Main",
-          "level": null,
-          "rate_control": "Bitrate",
-          "quality": 70
-        },
-        "webm_codec": "Vp9",
-        "opus_bitrate_kbps": 192,
-        "opus_application": "Audio",
-        "include_project_link": true
-      },
-      "started": null,
-      "render_time": null,
+      "render_time": 0.0,
       "last_output": null
     }
   ]
