@@ -6,7 +6,7 @@ import Foundation
 let width = 1920
 let height = 1080
 let fps: Int32 = 30
-let totalSeconds: Double = 32.0
+let totalSeconds: Double = CommandLine.arguments.count > 1 ? (Double(CommandLine.arguments[1]) ?? 50.0) : 50.0
 let totalFrames = Int(totalSeconds * Double(fps))
 
 let outputUrl = URL(fileURLWithPath: "/Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/GasFlow_SaaS_Ad_Final.mp4")
@@ -104,4 +104,9 @@ writer.finishWriting {
 }
 sema.wait()
 
-fputs("Successfully encoded \(frameIdx) frames to GasFlow_SaaS_Ad_Final.mp4\n", stderr)
+if writer.status == .completed {
+    print("Successfully encoded \(frameIdx) frames to GasFlow_SaaS_Ad_Final.mp4")
+} else {
+    print("Encoding failed: \(String(describing: writer.error))")
+    exit(1)
+}
