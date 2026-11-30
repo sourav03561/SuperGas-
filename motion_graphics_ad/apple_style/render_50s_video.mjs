@@ -1,22 +1,22 @@
 import { spawn } from 'child_process';
 import { execSync } from 'child_process';
 
-console.log('=== Step 1: Launching Headless Chrome 50s Motion Graphics Engine ===');
+console.log('=== Step 1: Launching Headless Chrome Zelios Motion Graphics Engine ===');
 
 const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', [
   '--headless',
-  '--remote-debugging-port=9348',
+  '--remote-debugging-port=9355',
   '--window-size=1920,1080',
   '--hide-scrollbars',
   '--no-sandbox',
   '--disable-gpu-vsync',
   '--allow-file-access-from-files',
-  'file:///Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/apple_style/ad_template_50s.html'
+  'file:///Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/apple_style/ad_template_motion_master.html'
 ]);
 
 await new Promise(r => setTimeout(r, 1500));
 
-const res = await fetch('http://127.0.0.1:9348/json');
+const res = await fetch('http://127.0.0.1:9355/json');
 const targets = await res.json();
 const wsUrl = targets[0].webSocketDebuggerUrl;
 
@@ -51,7 +51,7 @@ const fps = 30;
 const totalDuration = 50.0;
 const totalFrames = Math.round(fps * totalDuration); // 1500 frames
 
-console.log(`=== Step 2: Initializing Native Apple Silicon Hardware Encoder for ${totalDuration}s (${totalFrames} frames) ===`);
+console.log(`=== Step 2: Initializing Native Hardware Encoder for ${totalDuration}s (${totalFrames} frames) ===`);
 const encoder = spawn('/Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/engine/encoder', ['50.0', '30'], {
   stdio: ['pipe', 'inherit', 'inherit']
 });
@@ -98,4 +98,4 @@ execSync('swift /Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/merge_au
 // Copy final with music to GasFlow_SaaS_Ad_Final.mp4 so both point to the complete video
 execSync('cp /Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/GasFlow_SaaS_Ad_With_Music.mp4 /Users/soravsarkar/Desktop/SuperGas-/motion_graphics_ad/GasFlow_SaaS_Ad_Final.mp4');
 
-console.log('\n=== ALL COMPLETE: 50-Second GasFlow Master Commercial Ready ===');
+console.log('\n=== ALL COMPLETE: Zelios Agency Style 50-Second Master Commercial Ready ===');
